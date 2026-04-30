@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QuickSort Lab</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>QuickSort Lab ⚡</h1>
+    
+    <div class="input-section">
+      <label for="numberInput">Enter numbers (separated by commas):</label>
+      <input 
+        type="text" 
+        id="numberInput" 
+        placeholder="Example: 3, 5, 2, 6, 1"
+        autocomplete="off"
+      >
+    </div>
+
+    <div class="algorithm-section">
+      <label for="algorithmSelect">Choose Sorting Algorithm:</label>
+      <select id="algorithmSelect">
+        <option value="quickSort">QuickSort (Iterative)</option>
+        <option value="quickSortParallel">QuickSort (Parallel - Web Worker)</option>
+        <option value="mergeSort">MergeSort</option>
+        <option value="heapSort">HeapSort</option>
+        <option value="bubbleSort">BubbleSort (Slow!)</option>
+        <option value="insertionSort">InsertionSort</option>
+      </select>
+    </div>
+
+    <div class="visualization-section">
+      <label>
+        <input type="checkbox" id="visualizationToggle">
+        Show Sorting Visualization
+      </label>
+    </div>
+
+    <canvas id="sortingCanvas" style="display: none; border: 1px solid #ddd; margin: 20px 0; width: 100%;"></canvas>
+
+    <button id="sortBtn">Sort My Numbers!</button>
+
+    <div id="statsArea" class="stats-area hidden">
+      <p><strong>Algorithm:</strong> <span id="algorithmName"></span></p>
+      <p><strong>Time Taken:</strong> <span id="timeTaken"></span>ms</p>
+      <p><strong>Comparisons:</strong> <span id="comparisons"></span></p>
+    </div>
+
+    <div id="errorArea" class="error-area hidden">
+      <p id="errorMessage"></p>
+    </div>
+
+    <div id="resultArea" class="result-area hidden">
+      <h3>Sorted Result:</h3>
+      <p id="sortedOutput"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
